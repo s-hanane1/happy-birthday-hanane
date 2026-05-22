@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<!-- saved from url=(0040)file:///C:/Users/pc/Downloads/anniv.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Message</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    font-family:'Poppins',sans-serif;
+    position:relative;
+}
+
+/* خلفية القلوب */
+
+.hearts{
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:rgba(255,255,255,0.7);
+    animation:float 8s linear infinite;
+    font-size:20px;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* الكارد */
+
+.card{
+    width:340px;
+    height:240px;
+    position:relative;
+    perspective:1200px;
+    cursor:pointer;
+    z-index:2;
+}
+
+.card-inner{
+    width:100%;
+    height:100%;
+    position:relative;
+    transition:transform 1s;
+    transform-style:preserve-3d;
+}
+
+.card.open .card-inner{
+    transform:rotateY(180deg);
+}
+
+.front,
+.back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:25px;
+    backface-visibility:hidden;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* الواجهة */
+
+.front{
+    background:linear-gradient(135deg,#ff4d6d,#c9184a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+}
+
+.front h1{
+    font-family:'Great Vibes',cursive;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.front p{
+    font-size:0.9rem;
+    letter-spacing:2px;
+}
+
+/* الخلف */
+
+.back{
+    background:white;
+    transform:rotateY(180deg);
+    padding:25px;
+    text-align:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.back h2{
+    font-family:'Great Vibes',cursive;
+    color:#c9184a;
+    font-size:2.2rem;
+    margin-bottom:12px;
+}
+
+.back p{
+    color:#444;
+    line-height:1.7;
+    font-size:0.92rem;
+}
+
+/* اسمها */
+
+.name{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#ff4d6d;
+    font-weight:600;
+    font-family:'Great Vibes',cursive;
+}
+
+/* التوقيع */
+
+.signature{
+    margin-top:12px;
+    font-weight:600;
+    color:#c9184a;
+}
+
+/* النص السفلي */
+
+.tap{
+    position:absolute;
+    bottom:30px;
+    color:white;
+    font-size:0.8rem;
+    letter-spacing:3px;
+    opacity:0.8;
+}
+
+/* العداد */
+
+.counter{
+    position:absolute;
+    top:40px;
+    text-align:center;
+    color:white;
+    z-index:2;
+}
+
+.counter h3{
+    font-family:'Great Vibes',cursive;
+    font-size:2.5rem;
+}
+
+#days{
+    margin-top:10px;
+    background:rgba(255,255,255,0.2);
+    padding:10px 25px;
+    border-radius:40px;
+    backdrop-filter:blur(10px);
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts"><div class="heart" style="left: 69.1082vw; font-size: 25.0013px; animation-duration: 7.16601s;">❤</div><div class="heart" style="left: 24.7314vw; font-size: 29.1042px; animation-duration: 6.13784s;">❤</div><div class="heart" style="left: 12.0676vw; font-size: 26.6096px; animation-duration: 5.62397s;">❤</div><div class="heart" style="left: 2.62151vw; font-size: 22.8192px; animation-duration: 4.46063s;">❤</div><div class="heart" style="left: 7.81867vw; font-size: 14.5892px; animation-duration: 6.5255s;">❤</div><div class="heart" style="left: 83.164vw; font-size: 21.7794px; animation-duration: 4.83949s;">❤</div><div class="heart" style="left: 69.4118vw; font-size: 25.4144px; animation-duration: 7.12183s;">❤</div><div class="heart" style="left: 30.4506vw; font-size: 14.407px; animation-duration: 4.65252s;">❤</div><div class="heart" style="left: 82.4814vw; font-size: 23.1508px; animation-duration: 4.32915s;">❤</div><div class="heart" style="left: 37.2473vw; font-size: 16.3395px; animation-duration: 6.86644s;">❤</div><div class="heart" style="left: 3.53731vw; font-size: 19.4204px; animation-duration: 5.35209s;">❤</div><div class="heart" style="left: 76.8505vw; font-size: 10.8432px; animation-duration: 5.69968s;">❤</div><div class="heart" style="left: 30.703vw; font-size: 29.312px; animation-duration: 4.88472s;">❤</div><div class="heart" style="left: 52.6161vw; font-size: 21.3534px; animation-duration: 6.74858s;">❤</div><div class="heart" style="left: 40.2535vw; font-size: 19.5524px; animation-duration: 6.42952s;">❤</div><div class="heart" style="left: 31.2628vw; font-size: 13.1172px; animation-duration: 6.14589s;">❤</div><div class="heart" style="left: 61.0415vw; font-size: 21.2146px; animation-duration: 4.01914s;">❤</div><div class="heart" style="left: 14.5319vw; font-size: 24.7826px; animation-duration: 4.89991s;">❤</div><div class="heart" style="left: 21.4994vw; font-size: 21.5236px; animation-duration: 5.60374s;">❤</div><div class="heart" style="left: 82.7253vw; font-size: 27.0546px; animation-duration: 6.34856s;">❤</div><div class="heart" style="left: 80.6938vw; font-size: 26.5668px; animation-duration: 4.89714s;">❤</div><div class="heart" style="left: 47.4934vw; font-size: 10.5384px; animation-duration: 6.08923s;">❤</div><div class="heart" style="left: 42.2558vw; font-size: 27.9351px; animation-duration: 7.89734s;">❤</div><div class="heart" style="left: 4.76582vw; font-size: 12.4232px; animation-duration: 6.09841s;">❤</div><div class="heart" style="left: 59.2719vw; font-size: 14.7858px; animation-duration: 5.46081s;">❤</div><div class="heart" style="left: 7.20124vw; font-size: 28.617px; animation-duration: 5.8248s;">❤</div><div class="heart" style="left: 47.8835vw; font-size: 17.2583px; animation-duration: 5.73397s;">❤</div></div>
+
+<!-- العداد -->
+
+<div class="counter">
+
+    <h3>Our Love Story</h3>
+
+    <div id="days">872 Days • 21 Hours • 31 Minutes</div>
+
+</div>
+
+<!-- الكارد -->
+
+<div class="card open" id="card">
+
+    <div class="card-inner">
+
+        <!-- الوجه الأمامي -->
+
+        <div class="front">
+
+            <h1>For You ❤️</h1>
+
+            <p>CLICK TO OPEN</p>
+
+        </div>
+
+        <!-- الوجه الخلفي -->
+
+        <div class="back">
+
+            <h2>My Favorite Person</h2>
+
+            <p>
+                Every moment with you feels magical.
+                You make my world brighter,
+                calmer and happier.
+                Thank you for being part of my life.
+            </p>
+
+            <div class="name">
+                My Lovely Amdaakeel ❤️
+            </div>
+
+            <div class="signature">
+                Forever &amp; Always 💌
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="tap">
+    Made With Love ✨
+</div>
+
+<script>
+
+/* فتح الكارد */
+
+const card = document.getElementById("card");
+
+card.addEventListener("click", ()=>{
+
+    card.classList.toggle("open");
+
+});
+
+/* العداد */
+
+const startDate = new Date(2024,0,1);
+
+function updateCounter(){
+
+    const now = new Date();
+
+    const diff = now - startDate;
+
+    const days = Math.floor(diff / (1000*60*60*24));
+
+    const hours = Math.floor((diff / (1000*60*60)) % 24);
+
+    const minutes = Math.floor((diff / (1000*60)) % 60);
+
+    document.getElementById("days").innerHTML =
+
+    `${days} Days • ${hours} Hours • ${minutes} Minutes`;
+
+}
+
+setInterval(updateCounter,1000);
+
+updateCounter();
+
+/* القلوب */
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "❤";
+
+    heart.style.left = Math.random()*100 + "vw";
+
+    heart.style.fontSize = (Math.random()*20+10) + "px";
+
+    heart.style.animationDuration = (Math.random()*4+4) + "s";
+
+    document.querySelector(".hearts").appendChild(heart);
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },8000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+
+</body></html>
